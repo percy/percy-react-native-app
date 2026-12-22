@@ -14,7 +14,7 @@
     "node": ">=20.19.0"
   },
   "devDependencies": {
-    "@vitest/coverage-v8": "^2.0.0",
+    "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^9.10.0"
   }
 }
