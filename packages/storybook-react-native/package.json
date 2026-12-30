@@ -66,7 +66,7 @@
     "@percy/logger": "^1.30.0",
     "@percy/sdk-utils": "^1.30.0",
     "adm-zip": "^0.5.17",
-    "webdriverio": "^9.0.0",
+    "webdriverio": "^10.2.0",
     "ws": "^8.18.0"
   },
   "peerDependencies": {
@@ -80,9 +80,9 @@
   "devDependencies": {
     "@percy/appium-app": "~2.1.0",
     "@percy/cli": "^1.31.12",
-    "@vitest/coverage-v8": "^2.0.0",
-    "appium": "^2.19.0",
-    "appium-xcuitest-driver": "^8.4.3",
+    "@vitest/coverage-v8": "^5.1.2",
+    "appium": "^4.2.0",
+    "appium-xcuitest-driver": "^13.17.4",
     "eslint": "^9.10.0",
     "vitest": "^2.0.0"
   },
